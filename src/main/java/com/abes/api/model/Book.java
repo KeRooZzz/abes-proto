@@ -9,15 +9,14 @@ public class Book {
     @Id
     private Long id;
     private String title;
-    private String author;
+
 
     // Constructeurs
     public Book() {}
 
-    public Book(Long id, String title, String author) {
+    public Book(Long id, String title) {
         this.id = id;
         this.title = title;
-        this.author = author;
     }
 
     // Getters & Setters
@@ -37,11 +36,4 @@ public class Book {
         this.title = title;
     }
 
-    public String getAuthor() {
-        return author;
-    }
-
-    public void setAuthor(String author) {
-        this.author = author;
-    }
 }

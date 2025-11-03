@@ -31,10 +31,10 @@
         </dependency>
 
         <!-- Spring Data JDBC -->
-        <!-- <dependency>
+         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jdbc</artifactId>
-        </dependency> -->
+        </dependency>
 
         <!-- Base de données (ex: H2 ou PostgreSQL) -->
         <dependency>
