@@ -1,0 +1,28 @@
+# Fichiers et dossiers générés par Maven
+target/
+
+# Fichiers de logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*.bak
+
+# Fichiers de configuration IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Fichiers Eclipse
+.classpath
+.project
+.settings/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Données persistées de PostgreSQL (Docker)
+postgres-data/
